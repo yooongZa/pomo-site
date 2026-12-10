@@ -1,0 +1,21 @@
+# DRIPography
+
+> 원두 이름이나 패키지 사진으로 AI 핸드드립 레시피를 만들고, Apple Watch 타이머로 각 단계를 따라갑니다. 시음 노트는 iPhone에서 기록합니다.
+
+- 가격: 무료
+- App Store 버전: v1.0.15
+- 기기: iPhone · Apple Watch
+- 밝은 산미 V60 예시: 원두 15g, 물 250g, 92°C, 총 2분 40초
+
+## 사용법
+
+- [한국어](https://dripography.lazinessisthemotherof.dev/)
+- [English](https://dripography.lazinessisthemotherof.dev/en/)
+- [V60 레시피 계산기](https://dripography.lazinessisthemotherof.dev/#calculator)
+- [V60 레시피와 추출 시간](https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/)
+- [V60 brew guide](https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/)
+- [FAQ](https://dripography.lazinessisthemotherof.dev/#faq)
+
+## 다운로드
+
+- [App Store](https://apps.apple.com/app/id6776568595)

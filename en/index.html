@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pour-over recipes and an Apple Watch timer — DRIPography</title>
+<meta name="description" content="Get an AI pour-over recipe for your beans, calculate the water for each pour and follow the timer on Apple Watch. Save tasting notes on iPhone.">
+<link rel="canonical" href="https://dripography.lazinessisthemotherof.dev/en/">
+<link rel="alternate" hreflang="ko" href="https://dripography.lazinessisthemotherof.dev/">
+<link rel="alternate" hreflang="en" href="https://dripography.lazinessisthemotherof.dev/en/">
+<link rel="alternate" hreflang="x-default" href="https://dripography.lazinessisthemotherof.dev/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://dripography.lazinessisthemotherof.dev/en/">
+<meta property="og:title" content="Pour-over recipes and an Apple Watch timer — DRIPography">
+<meta property="og:description" content="Get an AI pour-over recipe for your beans, calculate the water for each pour and follow the timer on Apple Watch. Save tasting notes on iPhone.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://dripography.lazinessisthemotherof.dev/en/#app",
+  "name": "DRIPography",
+  "softwareVersion": "1.0.15",
+  "url": "https://dripography.lazinessisthemotherof.dev/en/",
+  "description": "Get an AI pour-over recipe for your beans, calculate the water for each pour and follow the timer on Apple Watch. Save tasting notes on iPhone.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": [
+    "iOS",
+    "watchOS"
+  ],
+  "installUrl": "https://apps.apple.com/app/id6776568595",
+  "offers": {
+    "@type": "Offer",
+    "price": 0
+  },
+  "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://dripography.lazinessisthemotherof.dev/en/#faq",
+  "url": "https://dripography.lazinessisthemotherof.dev/en/",
+  "about": {
+    "@id": "https://dripography.lazinessisthemotherof.dev/en/#app"
+  },
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I create an AI recipe for my coffee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter the bean name on iPhone or photograph the bag and confirm the name. Tap Create AI recipe, pick your dripper and the flavor you want, and review the suggested water amounts, temperature and steps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I use the Apple Watch timer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Save the recipe as a favorite on iPhone. Choose the beans and recipe on your watch and start brewing. The screen shows how much to pour and the time left. A tap on your wrist signals the next step."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I save tasting notes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open a brew in Tasting Notes on iPhone. Rate acidity, bitterness, strength and flavor, then add a note to compare with your next cup."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../style.css?v=20261210">
+<script defer src="../calculator.js"></script>
+<script defer src="https://stats.lazinessisthemotherof.dev/github-analytics.js?v=3"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://dripography.lazinessisthemotherof.dev/en/">DRIP<span>ography</span></a>
+    <nav>
+      <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/">V60 guide</a>
+      <a href="https://dripography.lazinessisthemotherof.dev/" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="app-name">
+  <div class="wrap">
+    <h1 id="app-name">Pour-over recipes and an Apple Watch timer</h1>
+    <p class="lead">Get an AI recipe for your beans. Follow each pour on Apple Watch and feel a tap when it’s time for the next step.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6776568595">Download on the App Store</a>
+    <p class="cta-note">App Store v1.0.15 · Free · iPhone + Apple Watch</p>
+  </div>
+</section>
+<section class="wrap" aria-labelledby="calc-title">
+  <div class="calculator" id="calculator">
+    <div class="calc-title">
+      <h2 id="calc-title">V60 recipe calculator</h2>
+      <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/">Brew guide →</a>
+    </div>
+    <div class="calc-inputs">
+      <label>Recipe
+        <select id="recipe">
+          <option value="bright" data-coffee="15" data-water="250" data-temp="92" data-first="45" data-second="105">Bright V60</option>
+          <option value="delicate" data-coffee="14" data-water="240" data-temp="88" data-first="40" data-second="100">Delicate V60</option>
+          <option value="balanced" data-coffee="16" data-water="250" data-temp="93" data-first="50" data-second="100">Balanced V60</option>
+        </select>
+      </label>
+      <label>Coffee (g)
+        <input id="dose" type="number" inputmode="decimal" min="0.1" max="1000" step="0.1" required value="15" aria-describedby="dose-error">
+      </label>
+    </div>
+    <p id="dose-error" role="alert" hidden>Enter 0.1 to 1,000 g in steps of 0.1 g.</p>
+    <output for="dose recipe" aria-live="polite" aria-atomic="true">
+      <span class="brew-total"><span>Total water <b><span data-value="total">250</span>g</b></span>
+      <span>1:<span data-value="ratio">16.67</span> · <span data-value="temp">92</span>°C · 2:40</span></span>
+      <span class="pours">
+        <span>Bloom<b><span data-value="bloom">45</span>g</b></span>
+        <span>Pour 1<b><span data-value="pour1">105</span>g</b></span>
+        <span>Pour 2<b><span data-value="pour2">100</span>g</b></span>
+      </span>
+    </output>
+    <p class="calc-note">Each step shows water to add. Changing the dose scales the pours and keeps the recipe’s temperature and time.</p>
+    <noscript>Enable JavaScript to adjust the dose. The original recipes are listed below.</noscript>
+  </div>
+</section>
+<section class="wrap brew-reference">
+  <h2>Three V60 recipes from the app</h2>
+  <table class="recipes">
+    <thead><tr><th scope="col">V60 recipe</th><th scope="col">Coffee</th><th scope="col">Water</th><th scope="col">Temp</th><th scope="col">Time</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Bright</th><td>15g</td><td>250g</td><td>92°C</td><td>2:40</td></tr>
+      <tr><th scope="row">Delicate</th><td>14g</td><td>240g</td><td>88°C</td><td>2:40</td></tr>
+      <tr><th scope="row">Balanced</th><td>16g</td><td>250g</td><td>93°C</td><td>2:40</td></tr>
+    </tbody>
+  </table>
+  <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/#bloom">Coffee ratios and bloom times →</a>
+</section>
+<section class="wrap" aria-labelledby="brew-screens-title">
+  <div id="screens" class="brew-screens">
+    <h2 id="brew-screens-title">One cup, two screens</h2>
+    <figure>
+      <a href="https://yooongza.github.io/pomo-site/screens/v60-recipe.png" target="_blank" rel="noreferrer">
+        <img src="https://yooongza.github.io/pomo-site/screens/v60-recipe.png" width="1206" height="2622"
+          alt="V60 recipe on iPhone with four steps at 92°C. Open full size.">
+      </a>
+      <figcaption><strong>iPhone</strong>Start with 15 g of coffee and 250 g of water.</figcaption>
+    </figure>
+    <figure>
+      <a href="https://yooongza.github.io/pomo-site/screens/v60-watch.png" target="_blank" rel="noreferrer">
+        <img src="https://yooongza.github.io/pomo-site/screens/v60-watch.png" width="422" height="514"
+          alt="Watch timer showing a 45 g bloom with 24 seconds left. Open full size.">
+      </a>
+      <figcaption><strong>Apple Watch</strong>Pour 45 g evenly to bloom the grounds.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap workflow">
+  <h2>From bag to tasting notes</h2>
+  <ol class="features">
+    <li class="feature"><h3>Add your beans</h3><p>Type the name on iPhone or photograph the bag and confirm the name.</p></li>
+    <li class="feature"><h3>Create an AI recipe</h3><p>Choose your dripper and flavor preferences. Save the recipe as a favorite.</p></li>
+    <li class="feature"><h3>Start the watch timer</h3><p>Choose the beans and recipe. Your watch shows grams and time remaining, then taps your wrist for each transition.</p></li>
+    <li class="feature"><h3>Record the taste</h3><p>Rate acidity, bitterness, strength and flavor on a five-point scale. Compare your notes next time.</p></li>
+  </ol>
+</section>
+<section class="wrap product-faq" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Frequently asked questions</h2>
+  <div class="faq">
+    <h3>How do I create an AI recipe for my coffee?</h3>
+    <p>Enter the bean name on iPhone or photograph the bag and confirm the name. Tap Create AI recipe, pick your dripper and the flavor you want, and review the suggested water amounts, temperature and steps.</p>
+  </div>
+  <div class="faq">
+    <h3>How do I use the Apple Watch timer?</h3>
+    <p>Save the recipe as a favorite on iPhone. Choose the beans and recipe on your watch and start brewing. The screen shows how much to pour and the time left. A tap on your wrist signals the next step.</p>
+  </div>
+  <div class="faq">
+    <h3>How do I save tasting notes?</h3>
+    <p>Open a brew in Tasting Notes on iPhone. Rate acidity, bitterness, strength and flavor, then add a note to compare with your next cup.</p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    © 2026 DRIPography ·
+    <a href="https://dripography.lazinessisthemotherof.dev/privacy/">Privacy</a> ·
+    <a href="https://dripography.lazinessisthemotherof.dev/support/">Support</a> ·
+    <a href="mailto:sukmack@gmail.com">Contact</a>
+  </div>
+</footer>
+</body>
+</html>
