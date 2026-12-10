@@ -55,6 +55,30 @@ nav a:hover { color: var(--fg); }
 .cta.secondary { background: var(--card); color: var(--fg); border: 1px solid var(--border); }
 .cta + .cta { margin-left: 10px; }
 .cta-note { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.brew-screens {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: 28px clamp(12px, 4vw, 32px);
+  align-items: center;
+  padding: 32px clamp(12px, 4vw, 36px);
+  background: radial-gradient(ellipse at 70% 40%, #743d171c, transparent 70%), var(--card);
+  border-radius: 22px;
+  text-align: center;
+  word-break: keep-all;
+}
+.brew-screens h2 { grid-column: 1 / -1; margin: 0; font-size: clamp(19px, 4vw, 24px); }
+.brew-screens figure { margin: 0; }
+.brew-screens a { display: block; width: min(90%, 235px); margin: 0 auto 22px; cursor: zoom-in; }
+.brew-screens a:focus-visible { outline: 3px solid var(--accent); outline-offset: 7px; }
+.brew-screens img {
+  display: block; width: 100%; height: auto;
+  border-radius: 13% / 6%;
+  box-shadow: 0 0 0 2px #272526, 0 0 0 4px #625f5d, 0 12px 24px #271a0d30;
+}
+.brew-screens figure:last-child a { width: min(82%, 190px); }
+.brew-screens figure:last-child img { border-radius: 22% / 18%; }
+.brew-screens figcaption { color: var(--muted); font-size: clamp(13px, 2vw, 15px); }
+.brew-screens strong { display: block; margin-bottom: 5px; color: var(--fg); }
 .features {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));

@@ -11,6 +11,6 @@ GitHub Pages 로 서빙된다: https://yooongza.github.io/pomo-site/
 ## 할 일
 
 - [x] `index.html` 의 CTA 버튼 — App Store 정식 링크로 교체 (2026-07-01 출시, id 6776568595)
-- [ ] 스크린샷 추가
+- [x] iPhone의 V60 추출 준비 화면과 Apple Watch 타이머 캡처 추가
 
 앱 소스는 별도 private repo (`pomo_coffee`).
