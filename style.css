@@ -163,3 +163,24 @@ footer.site {
   font-size: 13.5px;
 }
 footer.site a { color: var(--muted); }
+
+/* Shared product layout is only used by the two landing pages. */
+.brew-home {
+  --bg: #0e0e0e;
+  --fg: #eee;
+  --card: #151515;
+  --muted: #bbb;
+  --border: #333;
+  --font-mono: ui-monospace, Menlo, "Apple SD Gothic Neo", monospace;
+  color-scheme: dark;
+}
+.brew-home nav a { font-size: inherit; }
+.brew-home .feature { background: transparent; border-radius: 0; }
+.brew-home .showcase .calculator { background: #191919; border: 1px solid var(--border); border-radius: 14px; }
+.brew-home .calculator :is(select, input, .pours > span) { background: #262626; border-color: #555; }
+.brew-home .brew-total { border-color: #444; }
+.brew-home .wrap { padding-inline: 0; }
+.brew-home .showcase :is(.hero-copy small, .calc-title, .brew-reference) a { color: #ff8946; }
+.brew-home .wrap :is(h2, .calc-note) { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; }
+.brew-home .wrap h2 { letter-spacing: -.035em; }
+.brew-home .hero-copy small a { text-decoration: underline; text-underline-offset: 4px; }

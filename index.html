@@ -70,128 +70,195 @@
         "@type": "Answer",
         "text": "iPhone의 ‘시음 노트’에서 추출 기록을 열고 산미, 쓴맛, 농도, 향미를 평가하세요. 메모를 함께 남기면 다음에 같은 원두로 내린 커피와 비교할 수 있습니다."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "물 250g은 모든 원두에 똑같이 적용하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "밝은 산미를 위한 예시입니다. 원두량과 고른 레시피에 따라 물의 양과 추출 조건이 달라집니다."
+      }
     }
   ]
 }
 </script>
-<link rel="stylesheet" href="./style.css?v=20261210">
+<link rel="stylesheet" href="./style.css?v=20261217">
 <script defer src="./calculator.js"></script>
 <script defer src="https://stats.lazinessisthemotherof.dev/github-analytics.js?v=3"></script>
+<link rel="stylesheet" href="https://lazinessisthemotherof.dev/assets/showcase/showcase.css">
+<meta name="color-scheme" content="dark">
+<script type="module">
+  import { enhanceShowcase } from "https://lazinessisthemotherof.dev/assets/showcase/showcase.js";
+  enhanceShowcase(document.querySelector(".showcase"));
+</script>
 </head>
-<body>
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="https://dripography.lazinessisthemotherof.dev/">DRIP<span>ography</span></a>
-    <nav>
-      <a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/">V60 가이드</a>
+<body class="brew-home">
+<div class="showcase" lang="ko" data-product="dripography">
+  <nav class="show-nav" aria-label="제품 탐색">
+    <a href="https://lazinessisthemotherof.dev/"><img width="138" src="https://lazinessisthemotherof.dev/assets/logos/limod-white-h.png" alt="LIMOD"></a>
+    <div>
+      <a href="https://lazinessisthemotherof.dev/#products">← 제품 목록</a>
+      <a href="#guides">가이드</a>
+      <a href="#faq">FAQ</a>
       <a href="https://dripography.lazinessisthemotherof.dev/en/" lang="en">English</a>
-    </nav>
-  </div>
-</header>
-<main>
-<section class="hero" aria-labelledby="app-name">
-  <div class="wrap">
-    <h1 id="app-name">핸드드립 커피 레시피와 Apple Watch 타이머</h1>
-    <p class="lead">원두를 등록하면 AI가 맞춤 레시피를 만듭니다. Apple Watch에서 부을 물의 양을 확인하고 손목이 울리면 다음 단계를 시작하세요.</p>
-    <a class="cta" href="https://apps.apple.com/app/id6776568595">App Store에서 다운로드</a>
-    <p class="cta-note">App Store v1.0.15 · 무료 · iPhone + Apple Watch</p>
-  </div>
-</section>
-<section class="wrap" aria-labelledby="calc-title">
-  <div class="calculator" id="calculator">
-    <div class="calc-title">
-      <h2 id="calc-title">V60 레시피 계산기</h2>
-      <a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/">V60 추출 방법 →</a>
+      <a class="next-link" href="https://tabledown.lazinessisthemotherof.dev/" aria-label="Tabledown"><span>Tabledown </span>→</a>
     </div>
-    <div class="calc-inputs">
-      <label>레시피
-        <select id="recipe">
-          <option value="bright" data-coffee="15" data-water="250" data-temp="92" data-first="45" data-second="105">밝은 산미 V60</option>
-          <option value="delicate" data-coffee="14" data-water="240" data-temp="88" data-first="40" data-second="100">섬세한 향 V60</option>
-          <option value="balanced" data-coffee="16" data-water="250" data-temp="93" data-first="50" data-second="100">균형 잡힌 V60</option>
-        </select>
-      </label>
-      <label>원두 (g)
-        <input id="dose" type="number" inputmode="decimal" min="0.1" max="1000" step="0.1" required value="15" aria-describedby="dose-error">
-      </label>
+  </nav>
+  <main>
+    <header class="show-hero">
+      <div class="hero-copy">
+        <div class="app-name">
+          <svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 9h30l-11 16h-8z M8 15h22 M3 26h32M9 30v3q0 3 3 3h14q3 0 3-3v-3 M31 10h4q5 5-6 7M16 3v2m6-2v2"/></svg>
+          <h1 id="app-name">DRIPography</h1>
+        </div>
+        <p class="pitch">물을 더 부을 때,<br>손목이 알려줘요.</p>
+        <p class="lead">iPhone에서 원두와 원하는 맛을 고르세요. Apple Watch가 한 번에 부을 물의 양을 보여주고 다음 단계를 진동으로 알립니다.</p>
+        <div class="hero-links"><a class="main-action" href="https://apps.apple.com/app/id6776568595">App Store에서 받기<span aria-hidden="true">↗</span></a><a href="#how">기능 살펴보기 ↓</a></div>
+        <small><a href="#calculator">V60 레시피 계산기 열기 ↓</a></small>
+      </div>
+      <figure class="devices" id="screens">
+        <div class="device-pair">
+          <a class="picture watch" data-enlarge href="https://yooongza.github.io/pomo-site/screens/dripography-watch.webp"><img src="https://yooongza.github.io/pomo-site/screens/dripography-watch.webp" width="702" height="1110" alt="Apple Watch에 뜸 들이기 45g과 남은 시간 24초가 표시됩니다."></a>
+          <a class="picture phone" data-enlarge href="https://yooongza.github.io/pomo-site/screens/dripography-iphone.webp"><img src="https://yooongza.github.io/pomo-site/screens/dripography-iphone.webp" width="564" height="1122" alt="iPhone에 표시된 밝은 산미 V60 레시피"></a>
+        </div>
+      </figure>
+    </header>
+    <section id="how" aria-label="주요 기능">
+      <nav class="step-nav" aria-label="기능 바로가기">
+        <span class="eyebrow">// features</span>
+        <div>
+          <a href="#step-1" aria-label="원두와 취향"><b>01</b><span>원두와 취향</span></a>
+          <a href="#step-2" aria-label="레시피"><b>02</b><span>레시피</span></a>
+          <a href="#step-3" aria-label="손목 타이머"><b>03</b><span>손목 타이머</span></a>
+        </div>
+      </nav>
+      <div class="feature-track">
+        <article class="feature">
+          <div class="feature-copy" id="step-1">
+            <span class="eyebrow">01 / 03　원두와 취향</span>
+            <h2>원두와 원하는 맛을<br>먼저 골라요.</h2>
+            <p>원두 이름을 입력하거나 포장 사진을 찍어 확인하세요. 드리퍼와 원하는 맛을 고르면 AI가 물의 양과 온도, 붓는 순서를 제안합니다.</p>
+          </div>
+          <figure>
+            <a class="picture recipe" data-enlarge href="https://yooongza.github.io/pomo-site/screens/v60-recipe.png"><img src="https://yooongza.github.io/pomo-site/screens/v60-recipe.png" width="1206" height="2622" loading="lazy" alt="V60 레시피의 물 온도와 원두 무게"></a>
+            <figcaption>V60 레시피의 물 온도와 원두 무게</figcaption>
+          </figure>
+        </article>
+        <article class="feature">
+          <div class="feature-copy" id="step-2">
+            <span class="eyebrow">02 / 03　레시피</span>
+            <h2>원두 15g이면<br>물은 얼마나 필요할까?</h2>
+            <p>밝은 산미를 살리는 V60 레시피 예시입니다. 물 250g을 준비하고 45g을 고르게 부어 뜸을 들이세요.</p>
+          </div>
+          <figure>
+            <a class="picture pours" data-enlarge href="https://yooongza.github.io/pomo-site/screens/v60-recipe.png"><img src="https://yooongza.github.io/pomo-site/screens/v60-recipe.png" width="1206" height="2622" loading="lazy" alt="뜸 들이기부터 드로다운까지 단계별 물의 양"></a>
+            <figcaption>뜸 들이기부터 드로다운까지 단계별 물의 양</figcaption>
+          </figure>
+        </article>
+        <article class="feature">
+          <div class="feature-copy" id="step-3">
+            <span class="eyebrow">03 / 03　손목 타이머</span>
+            <h2>손목이 울리면<br>물을 더 부어요.</h2>
+            <p>저장한 레시피를 Apple Watch에서 시작하세요. 지금 부을 물의 양과 남은 시간을 보면서 다음 단계를 준비할 수 있습니다.</p>
+          </div>
+          <figure>
+            <a class="picture watch" data-enlarge href="https://yooongza.github.io/pomo-site/screens/dripography-watch.webp"><img src="https://yooongza.github.io/pomo-site/screens/dripography-watch.webp" width="702" height="1110" loading="lazy" alt="뜸 들이기 단계에 남은 시간과 물의 양"></a>
+            <figcaption>뜸 들이기 단계에 남은 시간과 물의 양</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+    <section class="info-block" id="guides">
+      <div><span class="eyebrow">// guides</span><h2>제품 가이드</h2></div>
+      <div>
+        <a class="guide-item" href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/"><span>01</span><span>V60 레시피와 추출 시간<small>원두량과 물의 비율부터 뜸 들이기까지</small></span><span aria-hidden="true">↗</span></a>
+        <a class="guide-item" href="#calculator"><span>02</span><span>원두량에 맞춰 물의 양 계산하기<small>웹 계산기 열기</small></span><span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section class="wrap" aria-labelledby="calc-title">
+      <div class="calculator" id="calculator">
+        <div class="calc-title">
+          <h2 id="calc-title">V60 레시피 계산기</h2>
+          <a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/">V60 추출 방법 →</a>
+        </div>
+        <div class="calc-inputs">
+          <label>레시피
+            <select id="recipe">
+              <option value="bright" data-coffee="15" data-water="250" data-temp="92" data-first="45" data-second="105">밝은 산미 V60</option>
+              <option value="delicate" data-coffee="14" data-water="240" data-temp="88" data-first="40" data-second="100">섬세한 향 V60</option>
+              <option value="balanced" data-coffee="16" data-water="250" data-temp="93" data-first="50" data-second="100">균형 잡힌 V60</option>
+            </select>
+          </label>
+          <label>원두 (g)
+            <input id="dose" type="number" inputmode="decimal" min="0.1" max="1000" step="0.1" required value="15" aria-describedby="dose-error">
+          </label>
+        </div>
+        <p id="dose-error" role="alert" hidden>원두량을 0.1g부터 1,000g까지 0.1g 단위로 입력하세요.</p>
+        <output for="dose recipe" aria-live="polite" aria-atomic="true">
+          <span class="brew-total"><span>총 물의 양 <b><span data-value="total">250</span>g</b></span>
+          <span>1:<span data-value="ratio">16.67</span> · <span data-value="temp">92</span>°C · 2:40</span></span>
+          <span class="pours">
+            <span>뜸들이기<b><span data-value="bloom">45</span>g</b></span>
+            <span>1차<b><span data-value="pour1">105</span>g</b></span>
+            <span>2차<b><span data-value="pour2">100</span>g</b></span>
+          </span>
+        </output>
+        <p class="calc-note">각 단계에서 새로 부을 양입니다. 원두량에 맞춰 물의 양을 조절하고 수온과 시간은 원래 레시피를 따릅니다.</p>
+        <noscript>계산하려면 JavaScript를 켜세요. 아래 표에서 기본 레시피를 볼 수 있습니다.</noscript>
+      </div>
+    </section>
+    <section class="wrap brew-reference">
+      <h2>원두에 따라 고르는 V60 레시피</h2>
+      <table class="recipes">
+        <thead><tr><th scope="col">V60 레시피</th><th scope="col">원두</th><th scope="col">물</th><th scope="col">수온</th><th scope="col">시간</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">밝은 산미</th><td>15g</td><td>250g</td><td>92°C</td><td>2:40</td></tr>
+          <tr><th scope="row">섬세한 향</th><td>14g</td><td>240g</td><td>88°C</td><td>2:40</td></tr>
+          <tr><th scope="row">균형 잡힌</th><td>16g</td><td>250g</td><td>93°C</td><td>2:40</td></tr>
+        </tbody>
+      </table>
+      <a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/#bloom">핸드드립 비율과 뜸들이기 →</a>
+    </section>
+    <section class="info-block" id="faq">
+      <div><span class="eyebrow">// FAQ</span><h2 id="faq-title">자주 묻는 질문</h2></div>
+      <div>
+        <details open>
+          <summary>원두에 맞는 AI 레시피는 어떻게 만드나요?</summary>
+          <p>iPhone에서 원두 이름을 입력하거나 패키지 사진을 찍어 이름을 확인하세요. ‘AI 레시피 만들기’를 누르고 드리퍼와 원하는 맛을 선택하면 AI가 물의 양과 온도, 물을 붓는 순서를 추천합니다.</p>
+        </details>
+        <details>
+          <summary>Apple Watch 타이머로 추출하려면 어떻게 하나요?</summary>
+          <p>iPhone에서 레시피를 즐겨찾기에 추가하세요. Apple Watch에서 원두와 레시피를 고르고 추출을 시작하면 단계별로 부을 물의 양과 남은 시간이 표시됩니다. 다음 단계로 넘어갈 때는 손목 진동으로 알려줍니다.</p>
+        </details>
+        <details>
+          <summary>추출한 커피의 맛을 시음 노트에 어떻게 남기나요?</summary>
+          <p>iPhone의 ‘시음 노트’에서 추출 기록을 열고 산미, 쓴맛, 농도, 향미를 평가하세요. 메모를 함께 남기면 다음에 같은 원두로 내린 커피와 비교할 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>물 250g은 모든 원두에 똑같이 적용하나요?</summary>
+          <p>밝은 산미를 위한 예시입니다. 원두량과 고른 레시피에 따라 물의 양과 추출 조건이 달라집니다.</p>
+        </details>
+      </div>
+    </section>
+    <div class="show-end">
+      <div><strong>DRIPography</strong><small>App Store v1.0.15 · 무료 · iPhone + Apple Watch</small></div>
+      <a class="main-action" href="https://apps.apple.com/app/id6776568595">App Store에서 받기<span aria-hidden="true">↗</span></a>
     </div>
-    <p id="dose-error" role="alert" hidden>원두량을 0.1g부터 1,000g까지 0.1g 단위로 입력하세요.</p>
-    <output for="dose recipe" aria-live="polite" aria-atomic="true">
-      <span class="brew-total"><span>총 물의 양 <b><span data-value="total">250</span>g</b></span>
-      <span>1:<span data-value="ratio">16.67</span> · <span data-value="temp">92</span>°C · 2:40</span></span>
-      <span class="pours">
-        <span>뜸들이기<b><span data-value="bloom">45</span>g</b></span>
-        <span>1차<b><span data-value="pour1">105</span>g</b></span>
-        <span>2차<b><span data-value="pour2">100</span>g</b></span>
-      </span>
-    </output>
-    <p class="calc-note">각 단계에서 새로 부을 양입니다. 원두량에 맞춰 물의 양을 조절하고 수온과 시간은 원래 레시피를 따릅니다.</p>
-    <noscript>계산하려면 JavaScript를 켜세요. 아래 표에서 기본 레시피를 볼 수 있습니다.</noscript>
-  </div>
-</section>
-<section class="wrap brew-reference">
-  <h2>원두에 따라 고르는 V60 레시피</h2>
-  <table class="recipes">
-    <thead><tr><th scope="col">V60 레시피</th><th scope="col">원두</th><th scope="col">물</th><th scope="col">수온</th><th scope="col">시간</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">밝은 산미</th><td>15g</td><td>250g</td><td>92°C</td><td>2:40</td></tr>
-      <tr><th scope="row">섬세한 향</th><td>14g</td><td>240g</td><td>88°C</td><td>2:40</td></tr>
-      <tr><th scope="row">균형 잡힌</th><td>16g</td><td>250g</td><td>93°C</td><td>2:40</td></tr>
-    </tbody>
-  </table>
-  <a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/#bloom">핸드드립 비율과 뜸들이기 →</a>
-</section>
-<section class="wrap" aria-labelledby="brew-screens-title">
-  <div id="screens" class="brew-screens">
-    <h2 id="brew-screens-title">V60으로 한 잔 내리기</h2>
-    <figure>
-      <a href="https://yooongza.github.io/pomo-site/screens/v60-recipe.png" target="_blank" rel="noreferrer">
-        <img src="https://yooongza.github.io/pomo-site/screens/v60-recipe.png" width="1206" height="2622"
-          alt="DRIPography iPhone 추출 준비 화면. 물 온도 92°C와 네 단계의 시간과 물의 양이 보입니다. 새 탭에서 확대">
-      </a>
-      <figcaption><strong>iPhone</strong>원두 15g과 물 250g을 준비합니다.</figcaption>
-    </figure>
-    <figure>
-      <a href="https://yooongza.github.io/pomo-site/screens/v60-watch.png" target="_blank" rel="noreferrer">
-        <img src="https://yooongza.github.io/pomo-site/screens/v60-watch.png" width="422" height="514"
-          alt="DRIPography Apple Watch 타이머. 뜸들이기 단계에서 물 45g과 남은 시간 24초를 표시합니다. 새 탭에서 확대">
-      </a>
-      <figcaption><strong>Apple Watch</strong>물 45g을 고르게 붓고 뜸을 들입니다.</figcaption>
-    </figure>
-  </div>
-</section>
-<section class="wrap workflow">
-  <h2>원두 등록부터 시음 노트까지</h2>
-  <ol class="features">
-    <li class="feature"><h3>원두 등록</h3><p>iPhone에서 원두 이름을 입력하거나 포장 사진을 찍고 이름을 확인하세요.</p></li>
-    <li class="feature"><h3>AI 레시피 만들기</h3><p>드리퍼와 원하는 맛을 선택하고 완성된 레시피를 즐겨찾기에 추가하세요.</p></li>
-    <li class="feature"><h3>Apple Watch 타이머</h3><p>시계에서 원두와 레시피를 고르세요. 단계마다 물의 양과 남은 시간이 표시되고 손목 진동으로 다음 단계를 알려줍니다.</p></li>
-    <li class="feature"><h3>시음 노트 남기기</h3><p>산미·쓴맛·농도·향미를 5점 척도로 기록하고 다음에 내린 커피와 비교하세요.</p></li>
-  </ol>
-</section>
-<section class="wrap product-faq" id="faq" aria-labelledby="faq-title">
-  <h2 id="faq-title">자주 묻는 질문</h2>
-  <div class="faq">
-    <h3>원두에 맞는 AI 레시피는 어떻게 만드나요?</h3>
-    <p>iPhone에서 원두 이름을 입력하거나 패키지 사진을 찍어 이름을 확인하세요. ‘AI 레시피 만들기’를 누르고 드리퍼와 원하는 맛을 선택하면 AI가 물의 양과 온도, 물을 붓는 순서를 추천합니다.</p>
-  </div>
-  <div class="faq">
-    <h3>Apple Watch 타이머로 추출하려면 어떻게 하나요?</h3>
-    <p>iPhone에서 레시피를 즐겨찾기에 추가하세요. Apple Watch에서 원두와 레시피를 고르고 추출을 시작하면 단계별로 부을 물의 양과 남은 시간이 표시됩니다. 다음 단계로 넘어갈 때는 손목 진동으로 알려줍니다.</p>
-  </div>
-  <div class="faq">
-    <h3>추출한 커피의 맛을 시음 노트에 어떻게 남기나요?</h3>
-    <p>iPhone의 ‘시음 노트’에서 추출 기록을 열고 산미, 쓴맛, 농도, 향미를 평가하세요. 메모를 함께 남기면 다음에 같은 원두로 내린 커피와 비교할 수 있습니다.</p>
-  </div>
-</section>
-</main>
-<footer class="site">
-  <div class="wrap">
-    © 2026 DRIPography ·
-    <a href="https://dripography.lazinessisthemotherof.dev/privacy/">개인정보 처리방침</a> ·
-    <a href="https://dripography.lazinessisthemotherof.dev/support/">지원</a> ·
+  </main>
+  <footer class="show-foot">
+    <a href="https://lazinessisthemotherof.dev/#products">← 제품 목록</a>
+    <a href="https://dripography.lazinessisthemotherof.dev/privacy/">개인정보 처리방침</a>
+    <a href="https://dripography.lazinessisthemotherof.dev/support/">지원</a>
     <a href="mailto:sukmack@gmail.com">문의</a>
-  </div>
-</footer>
+    <a href="https://tabledown.lazinessisthemotherof.dev/">Tabledown →</a>
+  </footer>
+  <dialog data-viewer aria-labelledby="photo-title">
+    <div class="viewer-bar">
+      <strong id="photo-title"></strong>
+      <form method="dialog"><button>닫기 ×</button></form>
+    </div>
+    <button class="viewer-zoom" aria-label="원본 크기 전환"><img alt=""></button>
+  </dialog>
+</div>
 </body>
 </html>
