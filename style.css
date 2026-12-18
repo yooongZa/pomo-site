@@ -184,3 +184,87 @@ footer.site a { color: var(--muted); }
 .brew-home .wrap :is(h2, .calc-note) { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; }
 .brew-home .wrap h2 { letter-spacing: -.035em; }
 .brew-home .hero-copy small a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Product comparisons. Only the selected competitor is shown on a narrow screen. */
+#compare.lm-compare{--lm-accent:#ffa568;--lm-rule:#34353d;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",Arial,sans-serif;container-type:inline-size;max-width:1240px;min-width:0;margin:0 auto;padding:clamp(32px,5vw,66px) 0;border-top:1px solid var(--lm-rule);color:#f8f8fa;line-height:1.55;letter-spacing:normal;text-align:left;overflow-wrap:anywhere;scroll-margin-top:74px}
+#compare.lm-compare *{box-sizing:border-box}
+#compare.lm-compare:lang(ko){word-break:keep-all}
+#compare .lm-kicker{color:var(--lm-accent);font-size:13px;font-weight:650;letter-spacing:.015em}
+#compare .lm-kicker span{color:#898a91;margin:0 6px}
+#compare #lm-title{font:inherit;font-size:clamp(25px,3vw,37px);letter-spacing:-.041em;font-weight:700;line-height:1.3;color:inherit;margin:10px 0 12px;max-width:none;text-align:left;text-wrap:balance}
+#compare .lm-intro{font:inherit;font-size:16px;color:#d1d3da;max-width:1020px;line-height:1.75;margin:0 0 24px;letter-spacing:-.01em}
+#compare .lm-choice{display:none}
+#compare .lm-scroll{border:1px solid #50515a;border-radius:14px;background:#0c0d11;overflow:auto}
+#compare table{display:table;border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:864px;width:100%;margin:0;line-height:1.43;font:inherit;font-size:clamp(13.5px,1.16vw,15.5px);letter-spacing:-.013em;color:#e5e6ed}
+#compare :is(th,td){font:inherit;padding:16px 9px;line-height:1.43;text-align:center;vertical-align:middle;color:inherit;border:0;border-bottom:1px solid #31323b;background:none;text-wrap:pretty}
+#compare tr>:where(:first-child){width:15.5%;padding-left:18px;text-align:left}
+#compare tr>:where(:last-child){width:21%;padding-left:14px;padding-right:15px;text-align:left}
+#compare thead th{background:#15171f;font-size:.94em;font-weight:600;text-wrap:balance}
+#compare tbody th{font-weight:690;font-size:1.04em}
+#compare tbody tr:first-child{background:linear-gradient(95deg,#2c190e,#20140e 75%,#1c120e);color:var(--lm-accent)}
+#compare tbody tr:first-child td{font-weight:620}
+#compare tbody tr:last-child>*{border-bottom:0}
+#compare a{border:0;color:inherit;text-decoration:none;font-size:inherit;font-weight:inherit}
+#compare a:hover,#compare summary:hover{color:var(--lm-accent);text-decoration:underline;text-underline-offset:3px}
+#compare :is(a,select,summary):focus-visible{outline:2px solid var(--lm-accent);outline-offset:3px}
+#compare td strong,#compare td small{display:block;font:inherit}
+#compare td strong{font-weight:620;color:#f5f5f5}
+#compare td small{color:#bfc2cc;font-weight:440;margin-top:5px;font-size:.92em}
+#compare tbody tr:first-child td small{color:#ead3c3}
+#compare .lm-yes{display:block;border:2.5px solid currentColor;width:17px;height:17px;border-radius:50%;margin:auto}
+#compare .lm-yes{margin-bottom:5px}
+#compare .lm-unknown{color:#a1a6b2}
+#compare .lm-key{display:flex;align-items:baseline;gap:5px 18px;flex-wrap:wrap;color:#b5b8c2;padding:12px 0 0;font-size:12px}
+#compare time{margin-left:auto;color:inherit;font-size:inherit}
+#compare .lm-note,#compare details p{margin:14px 0 0;color:#c4c6cf;font:inherit;font-size:14px;line-height:1.7;max-width:none}
+#compare .lm-action{margin:22px 0;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 20px;border-radius:12px;background:#191a20;border:1px solid #2e3038}
+#compare .lm-action strong{font-size:16px;font-weight:610;color:#f5f6fa;text-wrap:pretty}
+#compare .lm-action div{display:flex;gap:9px;flex:none}
+#compare .lm-action a{display:inline-flex;align-items:center;justify-content:center;padding:11px 14px;font-weight:620;line-height:1.45;min-height:44px;text-align:center;background:#30323c;color:white;font-size:14px;border-radius:8px;white-space:normal}
+#compare .lm-action a:first-child{background:var(--lm-accent);color:#261407}
+#compare details{margin:0;border:0;padding:0;background:transparent}
+#compare summary{display:inline-flex;width:auto;align-items:baseline;gap:10px;font:inherit;font-weight:560;font-size:15px;line-height:1.5;padding:10px 0;min-height:42px;color:#d2d5de;background:transparent;border:none;cursor:pointer;list-style:none}
+#compare summary::-webkit-details-marker{display:none}
+#compare summary::before{content:"+";font-weight:600;color:var(--lm-accent)}
+#compare details[open] summary::before{content:"−"}
+#compare summary::after{content:none}
+#compare details p{margin:0 0 9px;padding:0;max-width:970px}
+#compare .lm-refs{display:flex;gap:10px 17px;flex-wrap:wrap;font-size:13px;color:#c4c8d2}
+#compare .lm-refs a{text-decoration:underline;text-underline-offset:3px}
+@container (max-width:930px){
+  #compare .lm-action{align-items:stretch;flex-direction:column}
+  #compare .lm-action div{flex-wrap:wrap}
+}
+@supports selector(:has(option:checked)){
+ @container (max-width:865px){
+  #compare .lm-choice{display:flex;align-items:center;justify-content:space-between;font:inherit;font-size:14px;margin:0 0 12px;gap:8px;color:#dbdee7}
+  #compare .lm-choice select{display:block;position:static;appearance:auto;color-scheme:dark;font:inherit;font-weight:560;min-width:0;max-width:63%;width:auto;min-height:44px;border:1px solid #484a55;border-radius:8px;background:#191b22;color:#fff;padding:7px 12px;cursor:pointer}
+  #compare table{min-width:0;display:grid;grid-template-columns:27% 37% 36%;grid-template-rows:repeat(7,auto);grid-auto-flow:column;font-size:14px}
+  #compare table :is(thead,tbody,tr){display:contents}
+  #compare table tr>:is(th,td){display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0;width:auto;text-align:center;padding:14px 8px;font-size:1em;line-height:1.44;border-bottom:1px solid #30323a}
+  #compare table tr>:last-child{border-bottom:0}
+  #compare table thead tr>th{align-items:flex-start;text-align:left;font-size:.92em;background:#15171f}
+  #compare table tbody tr:first-child>*{color:var(--lm-accent);background:#26180f}
+  #compare table tbody th{background:#171921}
+  #compare .lm-yes{flex:none;margin:0 0 6px;width:15px;height:15px;border-width:2px}
+  #compare .lm-body:not(:has(option[value="1"]:checked)) tbody tr:nth-child(2),
+  #compare .lm-body:not(:has(option[value="2"]:checked)) tbody tr:nth-child(3),
+  #compare .lm-body:not(:has(option[value="3"]:checked)) tbody tr:nth-child(4),
+  #compare .lm-body:not(:has(option[value="4"]:checked)) tbody tr:nth-child(5){display:none}
+ }
+}
+@container (max-width:560px){
+ #compare .lm-intro{font-size:15px;line-height:1.6;margin-bottom:17px}
+ #compare .lm-action{padding:15px}
+ #compare .lm-action div{display:grid;grid-template-columns:1fr}
+ #compare .lm-note,#compare details p{font-size:13px}
+ #compare .lm-key{gap:5px 9px;font-size:11.8px}
+ #compare .lm-key span:nth-child(2){order:3}
+ #compare table{font-size:13.4px}
+ #compare table tr>:is(th,td){padding:13px 6px}
+}
+@container (max-width:340px){
+ #compare table{font-size:12.3px}
+ #compare table tr>:is(th,td){padding:12px 4px}
+ #compare table tbody th{overflow-wrap:anywhere}
+}
