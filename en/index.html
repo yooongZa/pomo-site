@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pour-over recipes and an Apple Watch timer — DRIPography</title>
-<meta name="description" content="Get an AI pour-over recipe for your beans, calculate the water for each pour and follow the timer on Apple Watch. Save tasting notes on iPhone.">
+<title>Apple Watch Coffee Timer and AI Pour-Over Recipes — DRIPography</title>
+<meta name="description" content="Use a coffee timer on iPhone or Apple Watch. Get an AI pour-over recipe for your beans, dripper and taste, including immersion brewers like the HARIO Switch and Clever.">
 <link rel="canonical" href="https://dripography.lazinessisthemotherof.dev/en/">
 <link rel="alternate" hreflang="ko" href="https://dripography.lazinessisthemotherof.dev/">
 <link rel="alternate" hreflang="en" href="https://dripography.lazinessisthemotherof.dev/en/">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://dripography.lazinessisthemotherof.dev/en/">
-<meta property="og:title" content="Pour-over recipes and an Apple Watch timer — DRIPography">
-<meta property="og:description" content="Get an AI pour-over recipe for your beans, calculate the water for each pour and follow the timer on Apple Watch. Save tasting notes on iPhone.">
+<meta property="og:title" content="Apple Watch Coffee Timer and AI Pour-Over Recipes — DRIPography">
+<meta property="og:description" content="Use a coffee timer on iPhone or Apple Watch. Get an AI pour-over recipe for your beans, dripper and taste, including immersion brewers like the HARIO Switch and Clever.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,7 +22,7 @@
   "name": "DRIPography",
   "softwareVersion": "1.0.15",
   "url": "https://dripography.lazinessisthemotherof.dev/en/",
-  "description": "Get an AI pour-over recipe for your beans, calculate the water for each pour and follow the timer on Apple Watch. Save tasting notes on iPhone.",
+  "description": "Use a coffee timer on iPhone or Apple Watch. Get an AI pour-over recipe for your beans, dripper and taste, including immersion brewers like the HARIO Switch and Clever.",
   "applicationCategory": "LifestyleApplication",
   "operatingSystem": [
     "iOS",
@@ -49,18 +49,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I create an AI recipe for my coffee?",
+      "name": "How does AI create a pour-over recipe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enter the bean name on iPhone or photograph the bag and confirm the name. Tap Create AI recipe, pick your dripper and the flavor you want, and review the suggested water amounts, temperature and steps."
+        "text": "If AI can find a recipe published by your roaster, it uses it as a starting point. Otherwise, it works from details such as roast level and tasting notes. In both cases it adapts water amount, temperature and pour sequence to your dripper and taste."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I use the Apple Watch timer?",
+      "name": "Can I use Apple Watch as a coffee timer without a recipe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Save the recipe as a favorite on iPhone. Choose the beans and recipe on your watch and start brewing. The screen shows how much to pour and the time left. A tap on your wrist signals the next step."
+        "text": "Yes. You can track total time and individual stages. For guided pours, save a recipe as a favorite on iPhone and start it on Apple Watch. The watch shows how much to pour and the time remaining, and taps your wrist at each new stage."
       }
     },
     {
@@ -73,16 +73,16 @@
     },
     {
       "@type": "Question",
-      "name": "Should I always use 250 g of water?",
+      "name": "Does the app support immersion drippers like the HARIO Switch and Clever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The example uses 15 g of coffee and 250 g of water for a bright cup. Adjust the amount of water to your coffee dose and recipe."
+        "text": "Yes. The Switch supports immersion, pour-over and hybrid brews. For the Switch and Clever, the app automatically adjusts the steps if the water held during immersion would exceed the dripper’s capacity."
       }
     }
   ]
 }
 </script>
-<link rel="stylesheet" href="https://yooongza.github.io/pomo-site/style.css?v=20261218-compare">
+<link rel="stylesheet" href="https://yooongza.github.io/pomo-site/style.css?v=97a5d1853745">
 <script defer src="../calculator.js"></script>
 <script defer src="https://stats.lazinessisthemotherof.dev/github-analytics.js?v=3"></script>
 <link rel="stylesheet" href="https://lazinessisthemotherof.dev/assets/showcase/showcase.css?v=7a4bf932">
@@ -111,10 +111,10 @@
           <svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 9h30l-11 16h-8z M8 15h22 M3 26h32M9 30v3q0 3 3 3h14q3 0 3-3v-3 M31 10h4q5 5-6 7M16 3v2m6-2v2"/></svg>
           <h1 id="app-name">DRIPography</h1>
         </div>
-        <p class="pitch">A tap on your wrist<br>for every pour.</p>
-        <p class="lead">Pick your coffee and the flavor you like on iPhone. Apple Watch shows how much to pour and taps your wrist for the next step.</p>
+        <p class="pitch">A coffee timer<br>on your wrist.</p>
+        <p class="lead">AI tailors a recipe to your beans, dripper and taste. Apple Watch shows pour amounts and time left, then taps your wrist for the next step.</p>
         <div class="hero-links"><a class="main-action" href="https://apps.apple.com/app/id6776568595">Get on the App Store<span aria-hidden="true">↗</span></a><a href="#how">Explore features ↓</a></div>
-        <small><a href="#calculator">Open the V60 calculator ↓</a></small>
+        <small><a href="#timer-guide">Use the timer without a recipe ↓</a></small>
       </div>
       <figure class="devices" id="screens">
         <div class="device-pair">
@@ -127,103 +127,112 @@
       <nav class="step-nav" aria-label="Feature navigation">
         <span class="eyebrow">// features</span>
         <div>
-          <a href="#step-1" aria-label="Your beans"><b>01</b><span>Your beans</span></a>
-          <a href="#step-2" aria-label="Recipe"><b>02</b><span>Recipe</span></a>
-          <a href="#step-3" aria-label="Timer"><b>03</b><span>Timer</span></a>
+          <a href="#step-1" aria-label="AI recipe"><b>01</b><span>AI recipe</span></a>
+          <a href="#step-2" aria-label="Dripper"><b>02</b><span>Dripper</span></a>
+          <a href="#step-3" aria-label="Coffee timer"><b>03</b><span>Coffee timer</span></a>
         </div>
       </nav>
       <article class="feature-copy" id="step-1">
         <div>
-          <span class="eyebrow">01 / 03　Your beans</span>
-          <h2>What do you feel like brewing today?</h2>
+          <span class="eyebrow">01 / 03　AI recipe</span>
+          <h2>How should I brew these beans?</h2>
         </div>
-        <p>Type in the name of your beans or take a photo of the bag. Pick your dripper and the flavor you want, and AI suggests a water temperature, pour sizes and timing for your beans.</p>
+        <p>Photograph the bag or enter the coffee name on iPhone. When your roaster publishes a recipe and AI can find it, that recipe is the starting point. AI adapts the water amount, temperature and pours to your dripper and taste.</p>
       </article>
       <article class="feature-copy" id="step-2">
         <div>
-          <span class="eyebrow">02 / 03　Recipe</span>
-          <h2>Start with a bright cup.</h2>
+          <span class="eyebrow">02 / 03　Dripper</span>
+          <h2>Brew with a HARIO Switch.</h2>
         </div>
-        <p>Try the Bright V60 recipe with 15 g of coffee and 250 g of water at 92°C. Pour 45 g to start the bloom. After 30 seconds, add 105 g, then finish with a 100 g pour.</p>
+        <p>Close the valve for immersion, leave it open for a pour-over, or combine both in a hybrid brew. If a step would exceed the capacity of your Switch or Clever, the app automatically adjusts the brewing steps.</p>
       </article>
       <article class="feature-copy" id="step-3">
         <div>
-          <span class="eyebrow">03 / 03　Timer</span>
-          <h2>When’s the next pour?</h2>
+          <span class="eyebrow">03 / 03　Coffee timer</span>
+          <h2>When is the next pour?</h2>
         </div>
-        <p>Save a recipe as a favorite on iPhone and start it on Apple Watch. Your watch shows how much water to add and taps your wrist when it’s time to pour again.</p>
+        <p>Follow a recipe on Apple Watch to see how much water to add and how much you’ve poured in total. For your own routine, start the coffee timer on iPhone or Apple Watch without a recipe.</p>
       </article>
     </section>
-    <section id="compare" class="lm-compare" aria-labelledby="lm-title" data-comparison="dripography" lang="en"><div class="lm-kicker">Compare <span aria-hidden="true">/</span> DRIPography</div><h2 id="lm-title">Bitter first cup? Adjust the next brew to your taste.</h2><p class="lm-intro">Scan the bag and pick a flavor. Apple Watch tells you when and how much to pour. Rate the acidity, bitterness, strength and flavor, and AI adjusts the water temperature, ratio and pours for your next recipe.</p><div class="lm-body"><label class="lm-choice">Compare with<select><option value="1" selected="">Shizuku</option><option value="2">Filtru</option></select></label><div class="lm-scroll"><table aria-label="DRIPography feature comparison" role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Product</th><th scope="col" role="columnheader">Adjust after tasting</th><th scope="col" role="columnheader">Starting a recipe</th><th scope="col" role="columnheader">Apple Watch guidance</th><th scope="col" role="columnheader">Pour schedule</th><th scope="col" role="columnheader">Tasting notes</th><th scope="col" role="columnheader">Best use</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader"><a href="https://dripography.lazinessisthemotherof.dev/en/" target="_blank" rel="noopener noreferrer" aria-label="DRIPography official source">DRIPography</a></th><td role="cell">AI uses four taste ratings</td><td role="cell">Bag photo or name</td><td role="cell">Weight, time and taps</td><td role="cell">By bean and taste</td><td role="cell">By bean</td><td role="cell"><strong>Free · Monthly AI allowance</strong><small>Refine the next cup</small></td></tr><tr role="row"><th scope="row" role="rowheader">Shizuku</th><td role="cell"><span class="lm-unknown" aria-label="Unverified">—</span></td><td role="cell">Built-in recipes like 4:6</td><td role="cell"><span class="lm-yes" role="img" aria-label="Supported"></span>Pro</td><td role="cell">Automatic steps</td><td role="cell"><span class="lm-yes" role="img" aria-label="Supported"></span></td><td role="cell"><strong>Free basics · Pro trial</strong><small>Voice control and preset recipes</small></td></tr><tr role="row"><th scope="row" role="rowheader">Filtru</th><td role="cell">Espresso taste guidance</td><td role="cell">Bag scan</td><td role="cell"><span class="lm-unknown" aria-label="Unverified">—</span></td><td role="cell">Guided timers</td><td role="cell"><span class="lm-yes" role="img" aria-label="Supported"></span></td><td role="cell"><strong>Scale-assisted brewing</strong><small>Compatible scales and brew journal</small></td></tr></tbody></table></div></div><div class="lm-key"><span>○  Documented support</span><span>—  Unverified in the sources reviewed. Support may still be available.</span><time dateTime="2026-12-18">Checked Dec 18, 2026</time></div><p class="lm-note">These are cumulative targets for the Bright Acidity V60 example. Add 45 g, 105 g and 100 g. Favorite the recipe on iPhone before starting it on Apple Watch.</p><div class="lm-action"><strong>Start with 15 g of coffee. Pour to 45 g, then 150 g, then 250 g on the scale.</strong><div><a href="#calculator">Calculate a V60 recipe</a><a href="https://apps.apple.com/app/id6776568595">Get it on the App Store</a></div></div><details><summary>What if I want less bitterness in my next pour-over?</summary><p>Shizuku guides preset recipes like 4:6, and Filtru helps tune espresso. To adjust a pour-over for the same beans, record bitterness in DRIPography and try the recipe suggested from your feedback.</p></details><details><summary>Sources and comparison criteria</summary><p>Based on official guides, store listings and release notes. Features and prices may vary by version and region.</p><div class="lm-refs"><a href="https://dripography.lazinessisthemotherof.dev/en/" target="_blank" rel="noopener noreferrer">DRIPography ↗</a><a href="https://apps.apple.com/us/app/dripography-ai-drip-timer/id6776568595" target="_blank" rel="noopener noreferrer">DRIPography · App Store · 1.0.15 ↗</a><a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/" target="_blank" rel="noopener noreferrer">DRIPography · V60 ↗</a><span>Shizuku</span><span>Filtru</span><span>Filtru · App Store · 5.0.6</span></div></details></section>
+    <section id="compare" class="lm-compare" aria-labelledby="lm-title" data-comparison="dripography" lang="en"><div class="lm-kicker">Compare <span aria-hidden="true">/</span> DRIPography</div><h2 id="lm-title">Bitter first cup? Adjust the next brew to your taste.</h2><p class="lm-intro">Scan the bag and pick a flavor. Apple Watch tells you when and how much to pour. Rate the acidity, bitterness, strength and flavor, and AI adjusts the water temperature, ratio and pours for your next recipe.</p><div class="lm-body"><label class="lm-choice">Compare with<select><option value="1" selected="">Shizuku</option><option value="2">Filtru</option></select></label><div class="lm-scroll"><table aria-label="DRIPography feature comparison" role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Product</th><th scope="col" role="columnheader">Adjust after tasting</th><th scope="col" role="columnheader">Starting a recipe</th><th scope="col" role="columnheader">Apple Watch guidance</th><th scope="col" role="columnheader">Pour schedule</th><th scope="col" role="columnheader">Tasting notes</th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader"><a href="https://dripography.lazinessisthemotherof.dev/en/" target="_blank" rel="noopener noreferrer" aria-label="DRIPography official source">DRIPography</a></th><td role="cell">AI uses four taste ratings</td><td role="cell">Bag photo or name</td><td role="cell">Weight, time and taps</td><td role="cell">By bean and taste</td><td role="cell">By bean</td></tr><tr role="row"><th scope="row" role="rowheader">Shizuku</th><td role="cell"><span class="lm-unknown" aria-label="Unverified">—</span></td><td role="cell">Built-in recipes like 4:6</td><td role="cell"><span class="lm-yes" role="img" aria-label="Supported"></span>Pro</td><td role="cell">Automatic steps</td><td role="cell"><span class="lm-yes" role="img" aria-label="Supported"></span></td></tr><tr role="row"><th scope="row" role="rowheader">Filtru</th><td role="cell">Espresso taste guidance</td><td role="cell">Bag scan</td><td role="cell"><span class="lm-unknown" aria-label="Unverified">—</span></td><td role="cell">Guided timers</td><td role="cell"><span class="lm-yes" role="img" aria-label="Supported"></span></td></tr></tbody></table></div></div><div class="lm-key"><span>○  Documented support</span><span>—  Unverified in the sources reviewed. Support may still be available.</span><time dateTime="2026-12-18">Checked Dec 18, 2026</time></div><p class="lm-note">To follow a recipe on Apple Watch, save it as a favorite on iPhone first.</p><div class="lm-action"><strong>Follow a recipe for your beans and dripper right on your wrist.</strong><div><a href="#timer-guide">Use the coffee timer</a><a href="https://apps.apple.com/app/id6776568595">Get it on the App Store</a></div></div><details><summary>Can I make my next cup less bitter?</summary><p>Yes. Rate bitterness in your tasting notes on iPhone. AI uses that feedback and your preferences to suggest changes to water temperature, brew ratio and pouring sequence.</p></details><details><summary>Sources and comparison criteria</summary><p>Based on official guides, store listings and release notes. Features and prices may vary by version and region.</p><div class="lm-refs"><a href="https://dripography.lazinessisthemotherof.dev/en/" target="_blank" rel="noopener noreferrer">DRIPography ↗</a><a href="https://apps.apple.com/us/app/dripography-ai-drip-timer/id6776568595" target="_blank" rel="noopener noreferrer">DRIPography · App Store · 1.0.15 ↗</a><a href="https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/" target="_blank" rel="noopener noreferrer">DRIPography · Sample recipe ↗</a><span>Shizuku</span><span>Filtru</span><span>Filtru · App Store · 5.0.6</span></div></details></section>
     <section class="info-block" id="guides">
       <div><span class="eyebrow">// guides</span><h2>Product guides</h2></div>
       <div>
-        <a class="guide-item" href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/"><span>01</span><span>V60 recipes and brewing times<small>From brew ratio to bloom</small></span><span aria-hidden="true">↗</span></a>
-        <a class="guide-item" href="#calculator"><span>02</span><span>Calculate the water for your coffee dose<small>Use the web calculator</small></span><span aria-hidden="true">↓</span></a>
+        <details>
+          <summary class="guide-item"><span>01</span><span>Use the coffee timer without a recipe<small>iPhone and Apple Watch</small></span></summary>
+          <p id="timer-guide">Open the coffee timer on either device and start it with your first pour. Mark each new pour to track both total time and time for the current stage. You can start without adding beans or saving a recipe.</p>
+        </details>
+        <details>
+          <summary class="guide-item"><span>02</span><span>Brew with the HARIO Switch<small>Choose how to use the valve</small></span></summary>
+          <p id="switch-guide">Select the HARIO Switch as your dripper. For immersion, keep the valve closed while the coffee steeps, then open it to drain. For a pour-over, leave the valve open. Choose hybrid to combine both methods in one brew.</p>
+        </details>
+        <details>
+          <summary class="guide-item"><span>03</span><span>Calculate water for your coffee dose<small>Compare three sample recipes</small></span></summary>
+          <section class="wrap" aria-labelledby="calc-title">
+            <div class="calculator" id="calculator">
+              <div class="calc-title">
+                <h2 id="calc-title">V60 example calculator</h2>
+                <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/">Brew guide →</a>
+              </div>
+              <div class="calc-inputs">
+                <label>Recipe
+                  <select id="recipe">
+                    <option value="bright" data-coffee="15" data-water="250" data-temp="92" data-first="45" data-second="105">Bright V60</option>
+                    <option value="delicate" data-coffee="14" data-water="240" data-temp="88" data-first="40" data-second="100">Delicate V60</option>
+                    <option value="balanced" data-coffee="16" data-water="250" data-temp="93" data-first="50" data-second="100">Balanced V60</option>
+                  </select>
+                </label>
+                <label>Coffee (g)
+                  <input id="dose" type="number" inputmode="decimal" min="0.1" max="1000" step="0.1" required value="15" aria-describedby="dose-error">
+                </label>
+              </div>
+              <p id="dose-error" role="alert" hidden>Enter 0.1 to 1,000 g in steps of 0.1 g.</p>
+              <output for="dose recipe" aria-live="polite" aria-atomic="true">
+                <span class="brew-total"><span>Total water <b><span data-value="total">250</span>g</b></span>
+                <span>1:<span data-value="ratio">16.67</span> · <span data-value="temp">92</span>°C · 2:40</span></span>
+                <span class="pours">
+                  <span>Bloom<b><span data-value="bloom">45</span>g</b></span>
+                  <span>Pour 1<b><span data-value="pour1">105</span>g</b></span>
+                  <span>Pour 2<b><span data-value="pour2">100</span>g</b></span>
+                </span>
+              </output>
+              <p class="calc-note">Each step shows water to add. Changing the dose scales the pours and keeps the recipe’s temperature and time.</p>
+              <noscript>Enable JavaScript to adjust the dose. The original recipes are listed below.</noscript>
+            </div>
+          </section>
+          <section class="wrap brew-reference">
+            <h2>Three sample recipes</h2>
+            <table class="recipes">
+              <thead><tr><th scope="col">Recipe</th><th scope="col">Coffee</th><th scope="col">Water</th><th scope="col">Temp</th><th scope="col">Time</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Bright</th><td>15g</td><td>250g</td><td>92°C</td><td>2:40</td></tr>
+                <tr><th scope="row">Delicate</th><td>14g</td><td>240g</td><td>88°C</td><td>2:40</td></tr>
+                <tr><th scope="row">Balanced</th><td>16g</td><td>250g</td><td>93°C</td><td>2:40</td></tr>
+              </tbody>
+            </table>
+            <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/#bloom">Coffee ratios and bloom times →</a>
+          </section>
+        </details>
       </div>
-    </section>
-    <section class="wrap" aria-labelledby="calc-title">
-      <div class="calculator" id="calculator">
-        <div class="calc-title">
-          <h2 id="calc-title">V60 recipe calculator</h2>
-          <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/">Brew guide →</a>
-        </div>
-        <div class="calc-inputs">
-          <label>Recipe
-            <select id="recipe">
-              <option value="bright" data-coffee="15" data-water="250" data-temp="92" data-first="45" data-second="105">Bright V60</option>
-              <option value="delicate" data-coffee="14" data-water="240" data-temp="88" data-first="40" data-second="100">Delicate V60</option>
-              <option value="balanced" data-coffee="16" data-water="250" data-temp="93" data-first="50" data-second="100">Balanced V60</option>
-            </select>
-          </label>
-          <label>Coffee (g)
-            <input id="dose" type="number" inputmode="decimal" min="0.1" max="1000" step="0.1" required value="15" aria-describedby="dose-error">
-          </label>
-        </div>
-        <p id="dose-error" role="alert" hidden>Enter 0.1 to 1,000 g in steps of 0.1 g.</p>
-        <output for="dose recipe" aria-live="polite" aria-atomic="true">
-          <span class="brew-total"><span>Total water <b><span data-value="total">250</span>g</b></span>
-          <span>1:<span data-value="ratio">16.67</span> · <span data-value="temp">92</span>°C · 2:40</span></span>
-          <span class="pours">
-            <span>Bloom<b><span data-value="bloom">45</span>g</b></span>
-            <span>Pour 1<b><span data-value="pour1">105</span>g</b></span>
-            <span>Pour 2<b><span data-value="pour2">100</span>g</b></span>
-          </span>
-        </output>
-        <p class="calc-note">Each step shows water to add. Changing the dose scales the pours and keeps the recipe’s temperature and time.</p>
-        <noscript>Enable JavaScript to adjust the dose. The original recipes are listed below.</noscript>
-      </div>
-    </section>
-    <section class="wrap brew-reference">
-      <h2>Three V60 recipes from the app</h2>
-      <table class="recipes">
-        <thead><tr><th scope="col">V60 recipe</th><th scope="col">Coffee</th><th scope="col">Water</th><th scope="col">Temp</th><th scope="col">Time</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Bright</th><td>15g</td><td>250g</td><td>92°C</td><td>2:40</td></tr>
-          <tr><th scope="row">Delicate</th><td>14g</td><td>240g</td><td>88°C</td><td>2:40</td></tr>
-          <tr><th scope="row">Balanced</th><td>16g</td><td>250g</td><td>93°C</td><td>2:40</td></tr>
-        </tbody>
-      </table>
-      <a href="https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/#bloom">Coffee ratios and bloom times →</a>
     </section>
     <section class="info-block" id="faq">
       <div><span class="eyebrow">// FAQ</span><h2 id="faq-title">Common questions</h2></div>
       <div>
         <details open>
-          <summary>How do I create an AI recipe for my coffee?</summary>
-          <p>Enter the bean name on iPhone or photograph the bag and confirm the name. Tap Create AI recipe, pick your dripper and the flavor you want, and review the suggested water amounts, temperature and steps.</p>
+          <summary>How does AI create a pour-over recipe?</summary>
+          <p>If AI can find a recipe published by your roaster, it uses it as a starting point. Otherwise, it works from details such as roast level and tasting notes. In both cases it adapts water amount, temperature and pour sequence to your dripper and taste.</p>
         </details>
         <details>
-          <summary>How do I use the Apple Watch timer?</summary>
-          <p>Save the recipe as a favorite on iPhone. Choose the beans and recipe on your watch and start brewing. The screen shows how much to pour and the time left. A tap on your wrist signals the next step.</p>
+          <summary>Can I use Apple Watch as a coffee timer without a recipe?</summary>
+          <p>Yes. You can track total time and individual stages. For guided pours, save a recipe as a favorite on iPhone and start it on Apple Watch. The watch shows how much to pour and the time remaining, and taps your wrist at each new stage.</p>
         </details>
         <details>
           <summary>How do I save tasting notes?</summary>
           <p>Open a brew in Tasting Notes on iPhone. Rate acidity, bitterness, strength and flavor, then add a note to compare with your next cup.</p>
         </details>
         <details>
-          <summary>Should I always use 250 g of water?</summary>
-          <p>The example uses 15 g of coffee and 250 g of water for a bright cup. Adjust the amount of water to your coffee dose and recipe.</p>
+          <summary>Does the app support immersion drippers like the HARIO Switch and Clever?</summary>
+          <p>Yes. The Switch supports immersion, pour-over and hybrid brews. For the Switch and Clever, the app automatically adjusts the steps if the water held during immersion would exceed the dripper’s capacity.</p>
         </details>
       </div>
     </section>

@@ -198,7 +198,6 @@ footer.site a { color: var(--muted); }
 #compare table{display:table;border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:864px;width:100%;margin:0;line-height:1.43;font:inherit;font-size:clamp(13.5px,1.16vw,15.5px);letter-spacing:-.013em;color:#e5e6ed}
 #compare :is(th,td){font:inherit;padding:16px 9px;line-height:1.43;text-align:center;vertical-align:middle;color:inherit;border:0;border-bottom:1px solid #31323b;background:none;text-wrap:pretty}
 #compare tr>:where(:first-child){width:15.5%;padding-left:18px;text-align:left}
-#compare tr>:where(:last-child){width:21%;padding-left:14px;padding-right:15px;text-align:left}
 #compare thead th{background:#15171f;font-size:.94em;font-weight:600;text-wrap:balance}
 #compare tbody th{font-weight:690;font-size:1.04em}
 #compare tbody tr:first-child{background:linear-gradient(95deg,#2c190e,#20140e 75%,#1c120e);color:var(--lm-accent)}
@@ -207,10 +206,6 @@ footer.site a { color: var(--muted); }
 #compare a{border:0;color:inherit;text-decoration:none;font-size:inherit;font-weight:inherit}
 #compare a:hover,#compare summary:hover{color:var(--lm-accent);text-decoration:underline;text-underline-offset:3px}
 #compare :is(a,select,summary):focus-visible{outline:2px solid var(--lm-accent);outline-offset:3px}
-#compare td strong,#compare td small{display:block;font:inherit}
-#compare td strong{font-weight:620;color:#f5f5f5}
-#compare td small{color:#bfc2cc;font-weight:440;margin-top:5px;font-size:.92em}
-#compare tbody tr:first-child td small{color:#ead3c3}
 #compare .lm-yes{display:block;border:2.5px solid currentColor;width:17px;height:17px;border-radius:50%;margin:auto}
 #compare .lm-yes{margin-bottom:5px}
 #compare .lm-unknown{color:#a1a6b2}
@@ -239,7 +234,7 @@ footer.site a { color: var(--muted); }
  @container (max-width:865px){
   #compare .lm-choice{display:flex;align-items:center;justify-content:space-between;font:inherit;font-size:14px;margin:0 0 12px;gap:8px;color:#dbdee7}
   #compare .lm-choice select{display:block;position:static;appearance:auto;color-scheme:dark;font:inherit;font-weight:560;min-width:0;max-width:63%;width:auto;min-height:44px;border:1px solid #484a55;border-radius:8px;background:#191b22;color:#fff;padding:7px 12px;cursor:pointer}
-  #compare table{min-width:0;display:grid;grid-template-columns:27% 37% 36%;grid-template-rows:repeat(7,auto);grid-auto-flow:column;font-size:14px}
+  #compare table{min-width:0;display:grid;grid-template-columns:27% 37% 36%;grid-template-rows:repeat(6,auto);grid-auto-flow:column;font-size:14px}
   #compare table :is(thead,tbody,tr){display:contents}
   #compare table tr>:is(th,td){display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0;width:auto;text-align:center;padding:14px 8px;font-size:1em;line-height:1.44;border-bottom:1px solid #30323a}
   #compare table tr>:last-child{border-bottom:0}
@@ -268,3 +263,9 @@ footer.site a { color: var(--muted); }
  #compare table tr>:is(th,td){padding:12px 4px}
  #compare table tbody th{overflow-wrap:anywhere}
 }
+
+.brew-home #guides details .wrap { margin-block: 12px 24px; }
+.brew-home #guides .brew-reference { padding-block: 0; }
+.brew-home #guides .brew-reference h2, .brew-home #guides .calc-title h2 { font-size: 20px; margin: 0; }
+.brew-home #guides .example-link { color: #ff8946; }
+.brew-home #guides :is(#timer-guide, #switch-guide) { scroll-margin-top: 95px; }

@@ -1,20 +1,29 @@
 # DRIPography
 
-> 원두 이름이나 패키지 사진으로 AI 핸드드립 레시피를 만들고, Apple Watch 타이머로 각 단계를 따라갑니다. 시음 노트는 iPhone에서 기록합니다.
+> iPhone과 Apple Watch에서 레시피 없이도 쓸 수 있는 커피 타이머와 AI 핸드드립 레시피 앱입니다. Apple Watch는 단계별 물의 양과 남은 시간을 표시하고 진동으로 다음 단계를 알려 줍니다.
+
+- 원두 제조사(로스터)가 공개한 추천 레시피를 확인할 수 있으면 AI가 먼저 참고하고, 드리퍼의 특성과 원하는 맛에 맞춰 물의 양과 온도, 붓는 순서를 제안합니다.
+- 하리오 스위치(HARIO Switch)는 침지식, 투과식, 하이브리드를 지원합니다. 하리오 스위치와 클레버는 침지 시 용량에 맞춰 추출 단계를 조정합니다.
+- iPhone에서 시음 노트를 남기고 다음 레시피에 반영할 수 있습니다.
 
 - 가격: 무료
 - App Store 버전: v1.0.15
 - 기기: iPhone · Apple Watch
-- 밝은 산미 V60 예시: 원두 15g, 물 250g, 92°C, 총 2분 40초
 
 ## 사용법
 
 - [한국어](https://dripography.lazinessisthemotherof.dev/)
 - [English](https://dripography.lazinessisthemotherof.dev/en/)
-- [V60 레시피 계산기](https://dripography.lazinessisthemotherof.dev/#calculator)
+- [커피 타이머](https://dripography.lazinessisthemotherof.dev/#timer-guide)
+- [하리오 스위치 추출 방식](https://dripography.lazinessisthemotherof.dev/#switch-guide)
+- [Coffee timer on iPhone and Apple Watch](https://dripography.lazinessisthemotherof.dev/en/#timer-guide)
+- [AI 레시피 FAQ](https://dripography.lazinessisthemotherof.dev/#faq)
+
+## 추출 예시
+
+- [V60 예시 계산기](https://dripography.lazinessisthemotherof.dev/#calculator)
 - [V60 레시피와 추출 시간](https://dripography.lazinessisthemotherof.dev/guides/v60-recipe/)
 - [V60 brew guide](https://dripography.lazinessisthemotherof.dev/en/guides/v60-recipe/)
-- [FAQ](https://dripography.lazinessisthemotherof.dev/#faq)
 
 ## 다운로드
 
