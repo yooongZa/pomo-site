@@ -115,6 +115,14 @@
         </div>
         <p class="pitch">손목에서 시작하는<br>커피 타이머.</p>
         <p class="lead">원두와 드리퍼, 취향에 맞춰 AI가 핸드드립 레시피를 만들어요. Apple Watch로 부을 물의 양과 남은 시간을 보고, 진동에 맞춰 다음 물을 부으세요.</p>
+        <script>
+          // The custom domain serves the same HTML. Only GitHub Pages uses this introduction.
+          if (location.hostname === "yooongza.github.io") {
+            const hero = document.currentScript.parentElement;
+            hero.querySelector(".pitch").replaceChildren("처음 내리는 핸드드립도", document.createElement("br"), "내 취향에 맞게.");
+            hero.querySelector(".lead").textContent = "AI가 원두의 특성과 드리퍼, 취향에 맞춰 레시피를 만들어요. Apple Watch 타이머가 언제, 얼마나 물을 부을지 단계마다 알려 줍니다.";
+          }
+        </script>
         <div class="hero-links"><a class="main-action" href="https://apps.apple.com/app/id6776568595">App Store에서 받기<span aria-hidden="true">↗</span></a><a href="#how">기능 살펴보기 ↓</a></div>
         <small><a href="#timer-guide">레시피 없이 타이머만 쓰기 ↓</a></small>
       </div>
