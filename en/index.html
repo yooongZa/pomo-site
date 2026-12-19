@@ -115,6 +115,14 @@
         </div>
         <p class="pitch">A coffee timer<br>on your wrist.</p>
         <p class="lead">AI tailors a recipe to your beans, dripper and taste. Apple Watch shows pour amounts and time left, then taps your wrist for the next step.</p>
+        <script>
+          // Keep the shared custom domain's introduction unchanged.
+          if (location.hostname === "yooongza.github.io") {
+            const hero = document.currentScript.parentElement;
+            hero.querySelector(".pitch").replaceChildren("Your first pour-over,", document.createElement("br"), "brewed your way.");
+            hero.querySelector(".lead").textContent = "AI tailors a recipe to your beans, dripper and taste. Your Apple Watch timer shows how much water to pour and taps your wrist when it’s time.";
+          }
+        </script>
         <div class="hero-links"><a class="main-action" href="https://apps.apple.com/app/id6776568595">Get on the App Store<span aria-hidden="true">↗</span></a><a href="#how">Explore features ↓</a></div>
         <small><a href="#timer-guide">Use the timer without a recipe ↓</a></small>
       </div>
